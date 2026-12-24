@@ -1,6 +1,8 @@
 {
-  "last_scan_date": "2026-12-22",
+  "last_scan_date": "2026-12-23",
   "notified": [
-    "KOSDAQ:098070"
+    "KOSPI:036460",
+    "KOSPI:005960",
+    "KOSPI:008490"
   ]
 }
